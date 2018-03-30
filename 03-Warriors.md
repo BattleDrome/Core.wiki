@@ -101,3 +101,27 @@ A warrior's attributes dictate their performance in battle and various activitie
 - **Strength (STR)** - This attribute is used to determine how much damage a warrior will inflict on a successful strike. It is also the secondary attribute in determining the warrior's hitpoints (minor impact compared to CON)
 - **Dexterity (DEX)** - This attribute is used both to determine your warriors skill at accurately striking the target, as well as your ability to dodge blows, and escape combat altogether.
 - **Luck** - This is a special attribute (which is more costly in points to advance). Luck has a slight impact on die rolls in favor of your warrior. Increasing luck will give you a slight edge in all random outcomes.
+
+# Warrior Balance & Profit
+Any and all fees paid to create, or upgrade a warrior are paid TO the warrior. This means that it increases their balance (the money is not lost, at least not yet...). And since you own that warrior, it's not really money spent, you can recover it at any time (with some exceptions).
+
+## Retiring
+A warrior can be retired at any time that they are "Idle" in order to reclaim 100% of their balance back to you, their owner. However be warned, that doing this means the warrior will be forever retired, and no longer able to participate or advance in any way! They will be immortalized in your warrior "stable" going forward (eventually you will be able to filter out retired warriors in the UI).
+
+It is a big decision on when you should retire a warrior. Do you risk that next battle? Knowing they might lose some of their balance? But you might also gain more!
+
+## Earning
+Warriors earn balance in a number of ways:
+- As mentioned above, all fees paid by you go to the warrior
+- Every time a warrior defeats another warrior they take HALF their balance!
+- Warriors win a prize pool for being the winner overall of an event
+
+Each time your warrior earns some money, a very small portion of it is forwarded to you their owner (think of it as income-tax for your warriors!). This provides a slow earning channel via your warrior if they are successful.
+
+## Losing Balance
+As mentioned warriors can be defeated in battle, meaning they could lose HALF of their balance! But don't worry, it's always only Half. So via this method a warrior can never lose ALL of their money.
+> ie: if a warrior has 100 Finney to start, and loses in a match, he now has 50 finney. If he then enters another match and loses again, he now has 25, etc... The number may get smaller, but will never reach zero.
+
+In addition, the warrior must pay an "Entry Fee" to enter an event. Note that you the player don't pay this directly, the warrior does (though you can choose to pay the warrior directly, to give them the money to afford this if you wish).
+
+These fees go to the prize pool, which is split between the crew, and the winner.
