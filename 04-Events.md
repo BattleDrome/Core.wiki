@@ -5,7 +5,13 @@ Events can be created by anyone, though they are currently (in the Beta) costly 
 # Event Properties
 Coming Soon
 
-# Polling Events
+# Spectating Events
+Coming Soon
+
+## The Combat Log
+Coming Soon
+
+## Polling Events
 Coming Soon
 
 # Cancelling Events
