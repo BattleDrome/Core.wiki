@@ -82,4 +82,10 @@ If you are finding that you are consistantly polling, and not gaining at least a
 > Note: Due to the known bugs with polling, there is still the odd case that you poll, and your gas is lost due to an error in the poll, this is a known bug and will be corrected, so in these cases the profitability calculations may not apply
 
 ## Unclaimed Prize Pool
-Coming Soon
+In the situation where an event completes without a winner. Where does it's Prize Pool go?
+
+Well luckily we've thought of that, and created the unclaimed prize pool. In this situation the prize pool from that event is dumped into the larger unclaimed prize pool. This pool is then used to enhance the event creation fee of future events (increasing the overall pool in those future events).
+
+This will match a contribution to the event up to the size of the fee paid by the creator. (provided there is enough funds in the unclaimed pool, if there is not, the remaining funds will simply be used)
+
+In this way 100% of the funds continue to be circulated and enhance the experience of all players.
