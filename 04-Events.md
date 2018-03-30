@@ -47,7 +47,20 @@ Each time the event is successfully polled, a limited amount of "time" passes, a
 As a safety net for warriors becoming "trapped" in an event, either due to lack of interest, long running event, or polling errors. We've built in the ability for anyone to cancel an event if over 24 hours has passed without any successful polls on an active event.
 
 # Cancelling Events
-Coming Soon
+Events can be cancelled in a couple of circumstances. This allows the event to be rolled back, any warriors who have joined are now freed to participate in other activities, and all fees (less gas costs) are refunded (this includes creation fees, and warrior join fees) each to their respective parties.
+
+Events can be cancelled in primarily 2 circumstances:
+
+##Cancelled by owner before event start
+In this case the owner of an event can cancel it if it has not started yet. This may be useful if an event is not drawing the interest the owner had hoped, or maybe they made a mistake in the settings.
+
+##Cancelled by anyone in the case of a stalled event
+This is the safety net that will prevent warriors from being trapped in an event, and prevent the loss of event creation fees by the creator in the scenario that the event becomes "frozen" and can't complete. While this technically shouldn't happen, even with errors on polling, it is possible due to a number of circumstances:
+- The event doesn't attract enough interest, so there aren't enough crew to poll it
+- The event is consistently throwing errors on poll (due to some combination of factors we haven't yet encountered and couldn't foresee), and crew become frustrated and give up on it.
+- The event is large and has been running long enough that it falls low in the list, attracting less attention.
+
+This type of cancellation can only be done if the event has gone at least 24 hours without a successful poll, at which point the event is considered "stalled" and can now be cancelled by anyone. In this case any combat that has already occurred is still permanent. If a warrior has been defeated, and funds (and damage) have changed hands, this is not reversible. However join fees for the event and event creation fees are still refunded as per normal.
 
 # Event Rewards
 There are 2 different sets of rewards (currently) for events. This will change in future versions of BattleDrome as we add more features and complexity (such as wagers, and advertising for example).
