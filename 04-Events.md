@@ -44,10 +44,10 @@ Events can be cancelled in a couple of circumstances. This allows the event to b
 
 Events can be cancelled in primarily 2 circumstances:
 
-##Cancelled by owner before event start
+## Cancelled by owner before event start
 In this case the owner of an event can cancel it if it has not started yet. This may be useful if an event is not drawing the interest the owner had hoped, or maybe they made a mistake in the settings.
 
-##Cancelled by anyone in the case of a stalled event
+## Cancelled by anyone in the case of a stalled event
 This is the safety net that will prevent warriors from being trapped in an event, and prevent the loss of event creation fees by the creator in the scenario that the event becomes "frozen" and can't complete. While this technically shouldn't happen, even with errors on polling, it is possible due to a number of circumstances:
 - The event doesn't attract enough interest, so there aren't enough crew to poll it
 - The event is consistently throwing errors on poll (due to some combination of factors we haven't yet encountered and couldn't foresee), and crew become frustrated and give up on it.
