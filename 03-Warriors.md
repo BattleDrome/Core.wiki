@@ -26,7 +26,6 @@ Different equipment types have different effects. All Equipment impacts the Warr
 In addition to this some equipment enables new abilities (Such as the Shield's ability to block etc), and/or directly affects combat in some way.
 
 ### Weapons
-
 Weapons have one of 4 classes. Each class has unique effects.
 
 - **Slashing Weapons**: Sword, Falchion
@@ -53,7 +52,6 @@ The effects these weapon types have is:
   - Heavily Decreases Str
 
 ### Shields
-
 Shields impact the warrior's ability to absorb damage, as well as allows them the ability to occasionally block attacks entirely.
 
 The effects different shield levels have:
@@ -75,7 +73,6 @@ The effects different shield levels have:
   - Ability to block any and all attack types from any weapon.
 
 ### Armor
-
 Armor primarily affects the Warriors ability to absorb damage, while also affecting their agility/dexterity.
 
 The effects different armor levels have:
@@ -91,8 +88,7 @@ The effects different armor levels have:
   - significant increase in Constitution
   - significant reduction in Dexterity
 
-##Potions
-
+## Potions
 Potions can be used for healing, or for speeding up warrior advancement.
 There are 2 types of potions in BattleDrome:
 
