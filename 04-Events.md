@@ -72,7 +72,7 @@ The size is designed so that under 90% of circumstances it is slightly profitabl
 
 If you are finding that you are consistantly polling, and not gaining at least a small profit (on a whole), then please let us know so we can further troubleshoot and tune the math on this.
 
-> Note: Due to the known bugs with polling, there is still the odd case that you poll, and your gas is lost due to an error in the poll, this is a known bug and will be corrected, so in these cases the profitability calculations may not apply
+> Note: Due to the known bugs with polling, there is still the odd case that you poll, and your gas is lost due to an error in the poll, this is a known bug and will be corrected, so in these cases the profitability calculations may not apply. This bug has been addressed numerous times but still exists. However it is now extremely rare. Extensive measures have been taken to ensure crew who poll an event are rewarded, and will 99.9% of the time this will be a directly profitable activity for them.
 
 ## Unclaimed Prize Pool
 In the situation where an event completes without a winner. Where does it's Prize Pool go?
