@@ -11,19 +11,7 @@ Events have several properties that can be set at creation time:
 - **Join Fee:** This is the fee that each warrior must pay to enter the event. Setting this low will make it easy for more warriors to join, but will also mean that little more funding gets injected into the prize pool. Usually for high profile events setting this fee higher will attract premium fighters, as they can both afford, and will be attracted by the larger prize pool.
 
 # Spectating Events
-Watching an event in the alpha is a fairly simplistic thing. You simply click "Watch Event" on the back of the event card, which will bring up the spectator interface. This interface is very minimal at the moment, and includes a log window, and a Poll Button. 
-
-For a description on polling, see the section below.
-
-## The Combat Log
-During the event, whenever a poll is successful, the event will execute a certain amount of time. And combat will progress. As the warriors engage with one another, deliver blows, dodge, escape, drink potions, etc. All of this is logged to the log window so you can watch the action unfold.
-
-> Note: the log will populate whenever a poll is successful, you don't have to be the one to poll.
-
-> Note: There are a few known issues with the spectate interface, please see issue #1 and related issues for more details in the issue tracker. But in summary:
-> - Logs can appear out of order, this is only a UI rendering bug. The attacks/etc are occurring in-order on the blockchain. We are still investigating why this happens
-> - Logs can be triggered twice by the UI. Again this is a UI rendering bug. Sometimes it sees the same logs up to 2 times. Meaning you will see repeat messages or a group of messages repeated.
-> - There are some bugs with polling, meaning sometimes you don't see logs for some time. See polling notes for more details on this.
+Watching an event in BattleDrome is fairly simple. You simply click "Open Event Spectator View" on the back of the event card, or the small pop-out icon on the front top right corner of the card, which will bring up the spectator interface.
 
 ## Polling Events
 Because combat in BattleDrome is executed 100% on the blockchain, and it is entirely decentralized. As a result transactions must be fed into the system to trigger that execution/processing. 
@@ -45,6 +33,11 @@ Each time the event is successfully polled, a limited amount of "time" passes, a
 > Note: There are a number of known bugs with polling currently. Some are still being investigated. Polling works as expected most of the time, however due to some intermittent conditions, occasionally an error is encountered. If this happens, please feel free to report it on the appropriate bugs in the issue tracker. Keep in mind, that because polls are random, you need only wait a little bit (as little as 1-2 blocks) and try again, the results will be different each time, so you have a good chance of getting around the error this way.
 
 As a safety net for warriors becoming "trapped" in an event, either due to lack of interest, long running event, or polling errors. We've built in the ability for anyone to cancel an event if over 24 hours has passed without any successful polls on an active event.
+
+## The Combat Log
+During the event, whenever a poll is successful, the event will execute a certain amount of time. And combat will progress. As the warriors engage with one another, deliver blows, dodge, escape, drink potions, etc. All of this is logged to the log window so you can watch the action unfold.
+
+> Note: the log will populate whenever a poll is successful, you don't have to be the one to poll.
 
 # Cancelling Events
 Events can be cancelled in a couple of circumstances. This allows the event to be rolled back, any warriors who have joined are now freed to participate in other activities, and all fees (less gas costs) are refunded (this includes creation fees, and warrior join fees) each to their respective parties.
